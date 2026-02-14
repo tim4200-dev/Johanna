@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Für Johanna</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, serif;
+            background: radial-gradient(circle at top, #1a1a1a, #000000);
+            color: #e6e6e6;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.75);
+            padding: 45px 55px;
+            max-width: 650px;
+            border-radius: 18px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+            text-align: center;
+            animation: fadeIn 2s ease;
+            z-index: 2;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.7;
+            margin-bottom: 22px;
+        }
+
+        .signature {
+            margin-top: 35px;
+            font-style: italic;
+            font-weight: bold;
+            opacity: 0.9;
+        }
+
+        .valentine {
+            margin-top: 20px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Dunkelrote Herzen */
+        .heart {
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            background: #8b0000;
+            transform: rotate(45deg);
+            animation: float 14s linear infinite;
+            opacity: 0.6;
+        }
+
+        .heart::before,
+        .heart::after {
+            content: "";
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            background: #8b0000;
+            border-radius: 50%;
+        }
+
+        .heart::before {
+            top: -9px;
+            left: 0;
+        }
+
+        .heart::after {
+            left: -9px;
+            top: 0;
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(110vh) rotate(45deg);
+            }
+            to {
+                transform: translateY(-10vh) rotate(45deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Für Johanna</h1>
+
+        <p>
+            Manche stehen auf Harmonie.<br>
+            Andere lieben Kontraste.<br>
+            Hell und dunkel,<br>
+            ruhig und intensiv.
+        </p>
+
+        <p>
+            Dunkler Stil, starke Präsenz,<br>
+            Tattoos mit Geschichte.<br>
+            Und jemand, der weiss,<br>
+            dass Gegensaetze oft am meisten knistern.
+        </p>
+
+        <p class="valentine">
+            Alles Gute zum Valentinstag.
+        </p>
+
+        <div class="signature">
+            – T
+        </div>
+    </div>
+
+    <div class="heart" style="left: 12%; animation-delay: 0s;"></div>
+    <div class="heart" style="left: 28%; animation-delay: 3s;"></div>
+    <div class="heart" style="left: 45%; animation-delay: 6s;"></div>
+    <div class="heart" style="left: 62%; animation-delay: 2s;"></div>
+    <div class="heart" style="left: 78%; animation-delay: 5s;"></div>
+    <div class="heart" style="left: 90%; animation-delay: 8s;"></div>
+
+</body>
+</html>
